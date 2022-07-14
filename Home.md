@@ -1,6 +1,6 @@
 Welcome to the BambuStudio wiki!
 
 # How to Compile
-[Windows] (https://github.com/bambulab/BambuStudio/wiki/Windows-Compile-Guide)
+[Windows Compile Guide](https://github.com/bambulab/BambuStudio/wiki/Windows-Compile-Guide)
 
-[Mac] (https://github.com/bambulab/BambuStudio/wiki/Mac-Compile-Guide)
+[Mac Compiule Guide](https://github.com/bambulab/BambuStudio/wiki/Mac-Compile-Guide)
