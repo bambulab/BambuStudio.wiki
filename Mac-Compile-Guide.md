@@ -26,5 +26,6 @@ building it use cmake
 `cmake ..  -DBBL_RELEASE_TO_PUBLIC=1 -DCMAKE_PREFIX_PATH="/Users/lane.wei/codes/dep_mac_new/usr/local" -DCMAKE_INSTALL_PREFIX="../install_release" -DCMAKE_BUILD_TYPE=Release -DCMAKE_MACOSX_RPATH=ON -DCMAKE_INSTALL_RPATH="/Users/lane.wei/codes/dep_mac_new/usr/local"`  
 `cmake --build . --target install --config Release`  
 
-building it use xcode
+building it use xcode  
 `cmake .. -GXcode -DBBL_RELEASE_TO_PUBLIC=1 -DCMAKE_PREFIX_PATH="/Users/lane.wei/codes/dep_mac_new/usr/local" -DCMAKE_INSTALL_PREFIX="../install_release" -DCMAKE_BUILD_TYPE=Release -DCMAKE_MACOSX_RPATH=ON -DCMAKE_INSTALL_RPATH="/Users/lane.wei/codes/dep_mac_new/usr/local"`  
+then building it using Xcode
