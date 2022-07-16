@@ -1,7 +1,7 @@
 # Enviroment setup
 Install Following tools:
 - Xcode from app store
-- Cmake from [cmake.org](https://cmake.org/download/)
+- Cmake (installed from brew)
 
 # building the deps
 Suppose you download the codes into /Users/username/work/projects/BambuStudio  
