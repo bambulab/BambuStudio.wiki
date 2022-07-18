@@ -23,9 +23,9 @@ create a directory to store the installed files at D:/work/Projects/BambuStudio/
 `mkdir build;cd build`  
 
 building it use cmake  
-`cmake ..  -DBBL_RELEASE_TO_PUBLIC=1 -DCMAKE_PREFIX_PATH="/Users/username/codes/BambuStudio/usr/local" -DCMAKE_INSTALL_PREFIX="../install_release" -DCMAKE_BUILD_TYPE=Release -DCMAKE_MACOSX_RPATH=ON -DCMAKE_INSTALL_RPATH="/Users/username/codes/BambuStudio/usr/local"`  
+`cmake ..  -DBBL_RELEASE_TO_PUBLIC=1 -DCMAKE_PREFIX_PATH="/Users/username/codes/BambuStudio/usr/local" -DCMAKE_INSTALL_PREFIX="../install_release" -DCMAKE_BUILD_TYPE=Release -DCMAKE_MACOSX_RPATH=ON -DCMAKE_INSTALL_RPATH="/Users/username/codes/BambuStudio/usr/local" -DCMAKE_MACOSX_BUNDLE=on`  
 `cmake --build . --target install --config Release`  
 
 building it use xcode  
-`cmake .. -GXcode -DBBL_RELEASE_TO_PUBLIC=1 -DCMAKE_PREFIX_PATH="/Users/username/codes/BambuStudio/usr/local" -DCMAKE_INSTALL_PREFIX="../install_release" -DCMAKE_BUILD_TYPE=Release -DCMAKE_MACOSX_RPATH=ON -DCMAKE_INSTALL_RPATH="/Users/username/codes/BambuStudio/usr/local"`  
+`cmake .. -GXcode -DBBL_RELEASE_TO_PUBLIC=1 -DCMAKE_PREFIX_PATH="/Users/username/codes/BambuStudio/usr/local" -DCMAKE_INSTALL_PREFIX="../install_release" -DCMAKE_BUILD_TYPE=Release -DCMAKE_MACOSX_RPATH=ON -DCMAKE_INSTALL_RPATH="/Users/username/codes/BambuStudio/usr/local" -DCMAKE_MACOSX_BUNDLE=on`  
 then building it using Xcode
