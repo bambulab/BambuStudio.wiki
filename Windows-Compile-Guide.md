@@ -1,11 +1,11 @@
-# Enviroment setup
+## Enviroment setup
 Install Following tools:
 - Visual Studio Community 2019 from [visualstudio.microsoft.com/vs/](https://visualstudio.microsoft.com/vs/) (Older versions are not supported as Bambu Studio requires support for C++17, and newer versions should also be ok);
 - Cmake from [cmake.org](https://cmake.org/download/)
 - Git from [gitforwindows.org](https://gitforwindows.org/) 
 - Perl from [strawberryperl](https://strawberryperl.com/)
 
-# building the deps
+## building the deps
 Suppose you download the codes into D:/work/Projects/BambuStudio  
 create a directory to store the dependence built: D:/work/Projects/BambuStudio_dep
 
@@ -16,7 +16,7 @@ create a directory to store the dependence built: D:/work/Projects/BambuStudio_d
 
 It takes "00:14:27.37" to finish it on my machine (11th Gen Intel(R) Core(TM) i9-11900 @2.50GHz   2.50 GHz, with 32.0 GB DDR)
 
-# building the Bambu Studio
+## building the Bambu Studio
 create a directory to store the installed files at D:/work/Projects/BambuStudio/install_dir  
 `cd BambuStudio`  
 `mkdir install_dir`  
