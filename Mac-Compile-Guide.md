@@ -1,4 +1,4 @@
-# Enviroment setup
+## Enviroment setup
 Install Following tools:  
 - Xcode from app store  
 - Cmake  
@@ -7,7 +7,7 @@ Install Following tools:
 
 Cmake, git, gettext can be installed from brew(brew install cmake git gettext)
 
-# building the deps
+## building the deps
 You need to build the dependence of BambuStudio first. (Only needs for the first time)  
 
 Suppose you download the codes into /Users/_username_/work/projects/BambuStudio  
@@ -23,7 +23,7 @@ for x86 architeccture
 `cmake ../ -DDESTDIR="/Users/username/work/projects/BambuStudio_dep" -DOPENSSL_ARCH="darwin64-x86_64-cc"`  
 `make -jN`  (N can be a number between 1 and the max cpu number)  
 
-# building the Bambu Studio
+## building the Bambu Studio
 create a directory to store the installed files at /Users/username/work/projects/BambuStudio/install_dir  
 `cd BambuStudio`  
 `mkdir install_dir`  
