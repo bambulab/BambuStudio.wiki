@@ -1,4 +1,4 @@
-## Enviroment setup
+## Environment setup
 Install Following tools:  
 - Xcode from app store  
 - Cmake  
