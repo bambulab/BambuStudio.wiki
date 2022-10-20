@@ -26,6 +26,6 @@ create a directory to store the installed files at /home/_username_/work/project
 `cmake .. -DSLIC3R_STATIC=ON -DSLIC3R_GTK=3 -DBBL_RELEASE_TO_PUBLIC=1 -DCMAKE_PREFIX_PATH="/home/_username_/work/projects/BambuStudio_dep/usr/local" -DCMAKE_INSTALL_PREFIX="../install_dir" -DCMAKE_BUILD_TYPE=Release`
 `cmake --build . --target install --config Release -jN` (N can be a number between 1 and the max cpu number)
 
-Currently we only give the steps on Ubuntu here,
-For more Linux Platforms or script building, we can find the details or help at https://github.com/bambulab/BambuStudio/issues/12.(Thanks to all the contributors)
+Currently we only give the steps on Ubuntu here,  
+For more Linux Platforms or script building, we can find the details or help at https://github.com/bambulab/BambuStudio/issues/12.(Thanks to all the contributors)  
 and we will update more details later on this Page.
