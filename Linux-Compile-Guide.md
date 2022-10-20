@@ -27,5 +27,5 @@ create a directory to store the installed files at /home/_username_/work/project
 `cmake --build . --target install --config Release -jN` (N can be a number between 1 and the max cpu number)
 
 Currently we only give the steps on Ubuntu here,  
-For more Linux Platforms or script building, we can find the details or help at https://github.com/bambulab/BambuStudio/issues/12.(Thanks to all the contributors)  
+For more Linux Platforms or script building, we can find the details or help at [Bambustudio build for linux](https://github.com/bambulab/BambuStudio/issues/12)(Thanks to all the contributors)  
 and we will update more details later on this Page.
