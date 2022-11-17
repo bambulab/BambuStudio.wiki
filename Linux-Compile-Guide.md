@@ -14,7 +14,7 @@ create a directory to store the dependence built: /home/_username_/work/projects
 `cd BambuStudio/deps`  
 `mkdir build;cd build`  
 
-`cmake ../ -DDESTDIR="/home/_username_/work/projects/BambuStudio_dep" -DCMAKE_BUILD_TYPE=Release -DDEP_WX_GTK3=1`
+`cmake ../ -DDESTDIR="/home/_username_/work/projects/BambuStudio_dep" -DCMAKE_BUILD_TYPE=Release -DDEP_WX_GTK3=1`  
 `make -jN` (N can be a number between 1 and the max cpu number)
 
 ## building the Bambu Studio
