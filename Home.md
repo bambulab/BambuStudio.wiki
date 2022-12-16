@@ -6,3 +6,6 @@ Welcome to the BambuStudio wiki!
 [Mac Compile Guide](https://github.com/bambulab/BambuStudio/wiki/Mac-Compile-Guide)
 
 [Linux Compile Guide](https://github.com/bambulab/BambuStudio/wiki/Linux-Compile-Guide)
+
+# CLI
+[Command Line Usage](https://github.com/bambulab/BambuStudio/wiki/Command-Line-Usage)
