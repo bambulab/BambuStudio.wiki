@@ -11,7 +11,7 @@ Install Following tools before building:
 `sudo dnf install m4`  
 `sudo dnf install perl`  
 `sudo dnf install extra-cmake-modules`  
-`sudo dnf install wayland-devel wayland-protocols-devel libxkbcommon-dev`  
+`sudo dnf install wayland-devel wayland-protocols-devel libxkbcommon-devel`  
 `sudo dnf install gtk3-dev webkit2gtk3-devel`  
 `sudo dnf install gstreamer1-devel gstreamer1-plugins-base-devel`  
 `sudo dnf install mesa-libOSMesa-devel`  
