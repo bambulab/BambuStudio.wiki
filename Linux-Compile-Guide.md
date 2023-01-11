@@ -14,7 +14,7 @@ Install Following tools before building:
 `sudo dnf install wayland-devel wayland-protocols-devel libxkbcommon-devel`  
 `sudo dnf install gtk3-dev webkit2gtk3-devel`  
 `sudo dnf install gstreamer1-devel gstreamer1-plugins-base-devel`  
-`sudo dnf install gstreamer1-plugin-openh264`   #for linux liveview decoder requirement
+`sudo dnf install gstreamer1-plugin-openh264`   #for linux liveview decoder requirement  
 `sudo dnf install mesa-libOSMesa-devel`  
 
 ## building the deps
