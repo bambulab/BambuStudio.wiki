@@ -32,11 +32,6 @@ create a directory to store the dependence built: /home/_username_/work/projects
 `cmake ../ -DDESTDIR="/home/_username_/work/projects/BambuStudio_dep" -DCMAKE_BUILD_TYPE=Release -DDEP_WX_GTK3=1`  
 `make -jN` (N can be a number between 1 and the max cpu number)
 
-when firstly built failed, we need to clean the patches of wxWidgets before start again:  
-`cd dep_wxWidgets-prefix/src/dep_wxWidgets`  
-`git reset --hard`  
-`cd -`
-
 ## building the Bambu Studio
 create a directory to store the installed files at /home/_username_/work/projects/BambuStudio/install_dir  
 `cd BambuStudio`  
@@ -49,3 +44,11 @@ create a directory to store the installed files at /home/_username_/work/project
 Currently these steps have been verified on ubuntu and fedora,  
 For more Linux Platforms or script building, we can find the details or help at [Bambustudio build for linux](https://github.com/bambulab/BambuStudio/issues/12)(Thanks to all the contributors)  
 and we will update more details later on this Page.
+
+
+## using scripts under ubuntu
+currently we support build it using scripts under ubuntu
+just execute following commands
+`cd BambuStudio`
+`./BuildLinux.sh -dsi`
+the binary and appimage will be generated
