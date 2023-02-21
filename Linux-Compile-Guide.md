@@ -47,8 +47,8 @@ and we will update more details later on this Page.
 
 
 ## using scripts under ubuntu
-currently we support build it using scripts under ubuntu
-just execute following commands
-`cd BambuStudio`
-`./BuildLinux.sh -dsi`
+currently we support build it using scripts under ubuntu  
+just execute following commands  
+`cd BambuStudio`  
+`./BuildLinux.sh -dsi`  
 the binary and appimage will be generated
