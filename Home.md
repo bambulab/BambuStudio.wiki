@@ -7,5 +7,7 @@ Welcome to the BambuStudio wiki!
 
 [Linux Compile Guide](https://github.com/bambulab/BambuStudio/wiki/Linux-Compile-Guide)
 
+[Running with Docker Guide](https://github.com/bambulab/BambuStudio/wiki/Docker-Run-Guide)
+
 # CLI
 [Command Line Usage](https://github.com/bambulab/BambuStudio/wiki/Command-Line-Usage)
