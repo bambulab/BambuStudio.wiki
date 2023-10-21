@@ -19,6 +19,12 @@ Install Following tools before building:
 `sudo dnf install gstreamer1-plugin-openh264`   #for linux liveview decoder requirement  
 `sudo dnf install mesa-libOSMesa-devel`  
 
+### 1.3 Solus
+Install Following tool before building:  
+`sudo eopkg it -c system.devel`  
+`sudo eopkg it git llvm-clang libglvnd-devel  wayland-devel libxkbcommon-devel wayland-protocols-devel extra-cmake-modules libcairo-devel libgtk-3-devel libsoup-devel libwebkit-gtk-devel  gstreamer-1.0-devel gstreamer-1.0-plugins-base-devel gstreamer-1.0-plugins-good gstreamer-1.0-plugins-bad gstreamer-1.0-plugins-bad-devel mesalib-devel libx11-devel glew-devel curl-devel`  
+
+
 ## 2. building the deps
 You need to build the dependence of BambuStudio first. (Only needs for the first time)  
 
