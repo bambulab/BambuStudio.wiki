@@ -11,3 +11,6 @@ Welcome to the BambuStudio wiki!
 
 # CLI
 [Command Line Usage](https://github.com/bambulab/BambuStudio/wiki/Command-Line-Usage)
+
+# BambuLab-Official-Wiki
+[BambuLab-Official-Wiki](https://github.com/bambulab/BambuStudio/wiki/BambuLab-Official-Wiki)
