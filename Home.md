@@ -14,3 +14,6 @@ Welcome to the BambuStudio wiki!
 
 # BambuLab-Official-Wiki
 [BambuLab-Official-Wiki](https://github.com/bambulab/BambuStudio/wiki/BambuLab-Official-Wiki)
+
+# How to contribute language
+[Contribute language](https://wiki.bambulab.com/en/bambu-studio/contribute-languages)
