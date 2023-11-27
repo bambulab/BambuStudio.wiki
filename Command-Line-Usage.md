@@ -5,9 +5,12 @@ OPTIONS:
 *  `--debug level`  
 &emsp;&emsp;Sets debug logging level. 0:fatal, 1:error, 2:warning, 3:info, 4:debug, 5:trace
 *  `--load-filaments "filament1.json;filament2.json;..."`  
-&emsp;&emsp;Load filament settings from the specified file list, the filament setting count should not exceed the filaments used in the 3mf.
+&emsp;&emsp;Load filament settings from the specified file list, the filament setting count should not exceed the filaments used in the 3mf.  
+the config file should be a full config instead of the one used in resources/profiles/BBL/filament, example 
+[filament.json](https://github.com/bambulab/BambuStudio/files/13469135/filament.json)
 *  `--load-settings "machine.json;process.json"`  
-&emsp;&emsp;Load machine/process settings from the specified file, up to 1 machine setting and 1 process setting supported.
+&emsp;&emsp;Load machine/process settings from the specified file, up to 1 machine setting and 1 process setting supported.  
+the config file should be a full config instead of the one used in resources/profiles/BBL/machine, or  resources/profiles/BBL/process, example [process.json](https://github.com/bambulab/BambuStudio/files/13469124/process.json), [machine.json](https://github.com/bambulab/BambuStudio/files/13469129/machine.json)
 *  `--outputdir dir`  
 &emsp;&emsp;Output directory for the exported files.
 *  `--arrange option`  
