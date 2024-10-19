@@ -4,6 +4,7 @@ Install Following tools:
 - Cmake from [cmake.org](https://cmake.org/download/)
 - Git from [gitforwindows.org](https://gitforwindows.org/) 
 - Perl from [strawberryperl](https://strawberryperl.com/)
+- pkg-config from [sourceforge](https://sourceforge.net/projects/pkgconfiglite/files/latest/download)
 
 ## building the deps
 Suppose you download the codes into D:/work/Projects/BambuStudio  
