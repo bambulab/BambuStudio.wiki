@@ -2,7 +2,7 @@
 ### 1.1 Ubuntu
 Install Following tools before building:  
 
-`sudo apt-get install cmake clang git g++ build-essential libgl1-mesa-dev m4 libwayland-dev libxkbcommon-dev wayland-protocols extra-cmake-modules pkgconf libglu1-mesa-dev libcairo2-dev libgtk-3-dev libsoup2.4-dev libwebkit2gtk-4.0-dev libgstreamer1.0-dev libgstreamer-plugins-good1.0-dev libgstreamer-plugins-base1.0-dev gstreamer1.0-plugins-bad libosmesa6-dev`  
+`sudo apt-get install cmake clang git g++ build-essential libgl1-mesa-dev m4 libwayland-dev libxkbcommon-dev wayland-protocols extra-cmake-modules pkgconf libglu1-mesa-dev libcairo2-dev libgtk-3-dev libsoup2.4-dev libwebkit2gtk-4.0-dev libgstreamer1.0-dev libgstreamer-plugins-good1.0-dev libgstreamer-plugins-base1.0-dev gstreamer1.0-plugins-bad libosmesa6-dev nasm yasm libx264-dev`  
 
 gstreamer1.0-plugins-bad will provide the h264 decoder in gstreamer for liveview  
 
@@ -18,6 +18,8 @@ Install Following tools before building:
 `sudo dnf install gstreamer1-devel gstreamer1-plugins-base-devel`  
 `sudo dnf install gstreamer1-plugin-openh264`   #for linux liveview decoder requirement  
 `sudo dnf install mesa-libOSMesa-devel`  
+`sudo dnf install -y https://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm`  
+`sudo dnf install nasm yasm x254-devel` #for ffmpeg
 
 ### 1.3 Solus
 Install Following tool before building:  
@@ -63,9 +65,10 @@ For more Linux Platforms or script building, we can find the details or help at 
 and we will update more details later on this Page.
 
 
-## 4. using scripts under ubuntu
-currently we support build it using scripts under ubuntu  
+## 4. using scripts under ubuntu and fedora
+currently we support build it using scripts under ubuntu and fedora
 just execute following commands  
 `cd BambuStudio`  
+`./BuildLinux.sh -u`  #install dependency package
 `./BuildLinux.sh -dsi`  
 the binary and appimage will be generated
