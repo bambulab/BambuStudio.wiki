@@ -8,6 +8,7 @@ gstreamer1.0-plugins-bad will provide the h264 decoder in gstreamer for liveview
 
 ### 1.2 Fedora
 Install Following tools before building:  
+`sudo dnf install -y https://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm`  
 `sudo dnf install gcc gcc-c++ cmake`  
 `sudo dnf install mesa-libGL-devel mesa-libGLU-devel`  
 `sudo dnf install m4`  
@@ -18,8 +19,7 @@ Install Following tools before building:
 `sudo dnf install gstreamer1-devel gstreamer1-plugins-base-devel`  
 `sudo dnf install gstreamer1-plugin-openh264`   #for linux liveview decoder requirement  
 `sudo dnf install mesa-libOSMesa-devel`  
-`sudo dnf install -y https://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm`  
-`sudo dnf install nasm yasm x254-devel` #for ffmpeg
+`sudo dnf install nasm yasm x264-devel` #for ffmpeg
 
 ### 1.3 Solus
 Install Following tool before building:  
