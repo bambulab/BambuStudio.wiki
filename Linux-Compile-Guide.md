@@ -69,6 +69,6 @@ and we will update more details later on this Page.
 currently we support build it using scripts under ubuntu and fedora
 just execute following commands  
 `cd BambuStudio`  
-`./BuildLinux.sh -u`  #install dependency package
+`./BuildLinux.sh -u`  #install dependency package  
 `./BuildLinux.sh -dsi`  
 the binary and appimage will be generated
