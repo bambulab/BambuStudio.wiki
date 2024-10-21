@@ -3,9 +3,12 @@ Install Following tools:
 - Xcode from app store  
 - Cmake  
 - git  
-- gettext  
+- gettext 
 
 Cmake, git, gettext can be installed from brew(brew install cmake git gettext)
+
+Install FFmpeg build dependency tools：
+brew install nasm yasm x264
 
 ## building the deps
 You need to build the dependence of BambuStudio first. (Only needs for the first time)  
