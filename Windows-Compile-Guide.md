@@ -12,10 +12,10 @@ create a directory to store the dependence built: D:/work/Projects/BambuStudio_d
 
 open 'x86 Native Tools Command Prompt for VS 2019' as the windows shell, and execute following commands in shell:  
 `cd BambuStudio/deps`  
-`mkdir build` 
-`mkdir BambuStudio_dep` 
-`cd build` 
-`cmake ../ -G "Visual Studio 17 2022" -A x64 -DDESTDIR="./BambuStudio_dep" -DCMAKE_BUILD_TYPE=Release -DDEP_DEBUG=OFF` 
+`mkdir build`  
+`mkdir BambuStudio_dep`  
+`cd build`  
+`cmake ../ -G "Visual Studio 17 2022" -A x64 -DDESTDIR="./BambuStudio_dep" -DCMAKE_BUILD_TYPE=Release -DDEP_DEBUG=OFF`  
 `msbuild /m ALL_BUILD.vcxproj`  
 
 It takes "00:14:27.37" to finish it on my machine (11th Gen Intel(R) Core(TM) i9-11900 @2.50GHz   2.50 GHz, with 32.0 GB DDR)
