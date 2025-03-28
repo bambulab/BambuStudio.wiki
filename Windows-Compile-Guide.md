@@ -1,6 +1,8 @@
 ## Environment setup
 Install Following tools:
 - Visual Studio Community 2022 from [visualstudio.microsoft.com/vs/](https://visualstudio.microsoft.com/vs/) (Older versions are not supported as Bambu Studio requires support for C++17, and newer versions should also be ok);
+Note: The MSVC version must not be higher than v143, otherwise Boost may fail to compile.
+https://github.com/boostorg/boost/issues/914
 - Cmake from [cmake.org](https://cmake.org/download/)
 - Git from [gitforwindows.org](https://gitforwindows.org/) 
 - Perl from [strawberryperl](https://strawberryperl.com/)
