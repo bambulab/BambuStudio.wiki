@@ -10,7 +10,7 @@ Install Following tools:
 Suppose you download the codes into D:/work/Projects/BambuStudio  
 create a directory to store the dependence built: D:/work/Projects/BambuStudio_dep
 
-open 'x86 Native Tools Command Prompt for VS 2019' as the windows shell, and execute following commands in shell:  
+open 'x64 Native Tools Command Prompt for VS 2019' as the windows shell, and execute following commands in shell:  
 `cd BambuStudio/deps`  
 `mkdir build`  
 `mkdir BambuStudio_dep`  
