@@ -9,6 +9,8 @@ Welcome to the BambuStudio wiki!
 
 [Running with Docker Guide](https://github.com/bambulab/BambuStudio/wiki/Docker-Run-Guide)
 
+[QA](https://github.com/bambulab/BambuStudio/wiki/QA)
+
 # CLI
 [Command Line Usage](https://github.com/bambulab/BambuStudio/wiki/Command-Line-Usage)
 
