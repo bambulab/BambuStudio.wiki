@@ -1,3 +1,7 @@
+### The AppImage fails to start and shows the error: "invalid (NULL) pointer instance"
+
+Try deleting the configuration files in the user directory at $HOME/.config/BambuStudio
+
 ### How to support libwebkit4.1gtk ?
 
 When building on Ubuntu 24.04, if libwebkit4.1gtk-dev is detected, wxWidgets will automatically depend on libwebkit4.1. On Ubuntu 22.04, if libwebkit4.0gtk-dev is detected, it will depend on libwebkit4.0.
